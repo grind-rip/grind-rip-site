@@ -1,0 +1,44 @@
+.user-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+
+  .form-group {
+    display: flex;
+  }
+
+  label {
+    width: 120px;
+  }
+
+  input {
+    font: inherit;
+    background-color: $bg-alt;
+    color: $fg;
+    border: none;
+  }
+
+  input {
+    background-color: $bg-alt;
+    color: $fg;
+    border: none;
+  }
+
+  textarea {
+    background-color: $bg-alt;
+    color: $fg;
+    border: none;
+    width: 400px;
+    min-height: 100px;
+    resize: both;
+  }
+
+  .form-footer {
+    margin-top: 10px;
+
+    a {
+      display: block;
+    }
+  }
+}

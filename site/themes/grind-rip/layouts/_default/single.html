@@ -6,6 +6,7 @@
   <div class="body">
     {{ .Content }}
   </div>
+  {{ partial "comments.html" }}
   <footer class="footer"></footer>
   {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
 {{ end }}

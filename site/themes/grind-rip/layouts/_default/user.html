@@ -1,0 +1,37 @@
+{{ define "main" }}
+<div class="user-container">
+  <h1>{{ .Title }}</h1>
+  <form class="user-form">
+    <div class="form-group">
+      <label>username:</label>
+      <span><a href="{ .URL }">grind</a></span>
+    </div>
+
+    <div class="form-group">
+      <label>created:</label>
+      <span>January 1, 1970</span>
+    </div>
+
+    <div class="form-group">
+      <label>karma:</label>
+      <span>1337</span>
+    </div>
+
+    <div class="form-group">
+      <label for="email">email:</label>
+      <input type="email" id="email" name="email" />
+    </div>
+
+    <div class="form-group">
+      <label>about:</label>
+      <textarea placeholder="" rows="6"></textarea>
+    </div>
+
+    <div class="form-footer">
+      <a href="/forgot">change password</a>
+      <a href="/comments">comments</a>
+    </div>
+  </form>
+</div>
+{{ end }} {{ define "aside" }} {{ partial "menu.html" (dict "menuID" "aside"
+"page" .) }} {{ end }}

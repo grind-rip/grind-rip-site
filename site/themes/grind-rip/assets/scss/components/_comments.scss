@@ -1,0 +1,61 @@
+.comment {
+    margin-bottom: 10px;
+}
+
+.meta {
+    color: $fg-alt;
+    margin-bottom: 4px;
+}
+
+.meta a {
+    color: $fg-alt;
+    text-decoration: none;
+}
+
+.meta a:hover {
+    text-decoration: underline;
+}
+
+.upvote {
+    color: #666;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.collapse {
+    cursor: pointer;
+    color: #666;
+    padding: 0 5px;
+}
+
+.indent {
+    border-left: 1px solid rgba(0, 0, 0, .1);
+    margin-left: 20px;
+    padding-left: 10px;
+}
+
+.text {
+    color: $fg;
+    line-height: 1.4;
+    margin-left: 0;
+    margin-bottom: 10px;
+}
+
+.reply {
+    font-size: 11px;
+    text-decoration: none;
+    color: #666;
+}
+
+.reply:hover {
+    text-decoration: underline;
+}
+
+textarea {
+  background-color: $bg-alt;
+  color: $fg;
+  border: none;
+  width: 600px;
+  min-height: 100px;
+  resize: both;
+}
