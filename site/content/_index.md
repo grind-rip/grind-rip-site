@@ -15,3 +15,13 @@ But in the quest for prestige and higher TC,
 He met his end while inverting a binary tree.
 
 </div>
+
+<div class="testimonials">
+<p>Our engineers have gotten flushed from these top companies</p>
+<p>Our users regularly get flushed from</p>
+<i class="fa-brands fa-amazon" aria-hidden="true" /></i>
+<i class="fa-brands fa-apple" aria-hidden="true" /></i>
+<i class="fa-brands fa-google" aria-hidden="true" /></i>
+<i class="fa-brands fa-meta" aria-hidden="true" /></i>
+<i class="fa-brands fa-microsoft" aria-hidden="true" /></i>
+</div>
