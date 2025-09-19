@@ -101,10 +101,10 @@ name = 'docs'
 pageRef = '/docs'
 weight = 50
 
-[[menus.main]]
-name = 'interviews'
-pageRef = '/interviews'
-weight = 60
+# [[menus.main]]
+# name = 'interviews'
+# pageRef = '/interviews'
+# weight = 60
 
 [[menus.aside]]
 name = 'blind_75.md'

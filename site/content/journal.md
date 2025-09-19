@@ -545,7 +545,7 @@ As of today, I've been studying for 6 weeks.
 
 ## 2025-02-10
 
-* Phone interview with [Kingland](https://www.kingland.com). TC is ~$150k, base + bonus (LMAO). Also requires 2-3 days in office. I'm just going to go through the interview process for the reps.
+* Phone interview with [Kingland](https://www.kingland.com). TC is `~$150k`, base + bonus (LMAO). Also requires 2-3 days in office. I'm just going to go through the interview process for the reps.
 
 ## 2025-02-11
 

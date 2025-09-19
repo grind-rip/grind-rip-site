@@ -1,7 +1,7 @@
 +++
 title = 'Amazon'
 slug = 'amazon'
-draft = false
+draft = true
 description =  '''
 Solutions for the Amazon online assessment
 '''

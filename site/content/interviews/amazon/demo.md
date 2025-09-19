@@ -1,7 +1,7 @@
 +++
 title = 'Demo'
 slug = 'demo'
-draft = false
+draft = true
 description =  '''
 Solution for the demo of the Amazon online assessment
 '''
