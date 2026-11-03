@@ -1,7 +1,7 @@
 baseURL = 'https://grind.rip'
 languageCode = 'en-us'
 title = 'grind.rip'
-theme = 'grind-rip'
+theme = 'terminal'
 
 # Google Analytics measurement ID (Google Analytics 4)
 [services]
@@ -41,15 +41,10 @@ theme = 'grind-rip'
   description = 'From Grind Hell, with Love'
 
   [params.seo]
-  meta_og_title = 'grind.rip'
-  meta_og_description = 'From Grind Hell, with Love'
-  meta_og_site_name = 'grind.rip'
-  meta_og_image = 'grind-rip-256x256.png'
-  meta_twitter_title = 'grind.rip'
-  meta_twitter_description = 'From Grind Hell, with Love'
-  meta_twitter_site = '@grind_rip'
-  meta_twitter_creator = '@grind_rip'
-  meta_twitter_image = 'grind-rip-256x256.png'
+  image = 'grind-rip-256x256.png'
+  twitter_card = 'summary'
+  twitter_site = '@grind_rip'
+  twitter_creator = '@grind_rip'
 
   [[params.socials]]
   icon = 'fa-brands fa-github'
@@ -63,7 +58,7 @@ theme = 'grind-rip'
 
   [[params.socials]]
   icon = 'fa-brands fa-youtube'
-  name = 'YoutTube'
+  name = 'YouTube'
   url = 'https://www.youtube.com/@grind-rip'
 
   [[params.socials]]
@@ -72,7 +67,7 @@ theme = 'grind-rip'
   url = 'https://discord.gg/KgdQCYpZ'
 
   [[params.socials]]
-  icon = 'fa-solid fa-envelope'
+  icon = 'fa-sharp fa-regular fa-envelope'
   name = 'Email'
   url = 'mailto:0x@nickolaskraus.io'
 

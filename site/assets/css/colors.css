@@ -1,0 +1,39 @@
+/*
+ * doom-one
+ *
+ * See: https://github.com/doomemacs/themes
+ *
+ * Doom One mappings:
+ *
+ *   bg     → bg
+ *   bg-alt → bg-alt
+ *   bg-1   → base4 (grey)
+ *   bg-2   → base5
+ *   fg     → fg
+ *   fg-1   → base7
+ *   fg-2   → base6
+ *   border → base5 (fg-alt)
+ *   accent → red
+ *   marker → base4 (grey)
+ */
+@theme {
+  /* Backgrounds */
+  --color-bg: #282c34;
+  --color-bg-alt: #21242b;
+  --color-bg-1: #3f444a;
+  --color-bg-2: #5b6268;
+
+  /* Foregrounds */
+  --color-fg: #bbc2cf;
+  --color-fg-1: #9ca0a4;
+  --color-fg-2: #73797e;
+
+  /* Borders */
+  --color-border: #5b6268;
+
+  /* Accents */
+  --color-accent: #ff6c6b;
+
+  /* Markers */
+  --color-marker: #3f444a;
+}

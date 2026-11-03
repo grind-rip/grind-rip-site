@@ -8,5 +8,5 @@ objects of a given type.
 '''
 +++
 
-{{< include-md "content/docs/_docs/arrays.md" >}}
+{{% include-md "content/docs/_docs/arrays.md" %}}
 [Source](https://github.com/grind-rip/docs/blob/master/arrays.md)
